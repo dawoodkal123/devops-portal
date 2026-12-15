@@ -130,6 +130,14 @@ const learningPaths = [
         ]
       },
       {
+        title: "Read system logs",
+        commands: [
+          { text: "journalctl -b -n 50 --no-pager", note: "Read the 50 newest log entries from this boot." },
+          { text: 'journalctl -u <service> --since "1 hour ago" --no-pager', note: "Filter recent logs for one service; replace <service>." }
+        ]
+      },
+
+      {
         title: "Install a package on Ubuntu or Debian",
         commands: [
           { text: "sudo apt update", note: "Refresh the package index; this does not upgrade all installed software." },
